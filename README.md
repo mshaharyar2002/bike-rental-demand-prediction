@@ -26,3 +26,10 @@ Python, pandas, NumPy, Matplotlib and scikit-learn.
 1. Open the notebook in Google Colab.
 2. Upload `hour.csv` to the Colab session.
 3. Run all notebook cells from top to bottom.
+
+## Troubleshooting: hour.csv not found:
+
+if the notebook says: filenotfounderror then:
+1. click folder icon on the left and upload the hour.csv.
+2. check if the file is uploaded with the exact name: hour.csv
+3. in the notebook read it using python: bike_data = pd.read_csv("/content/hour/csv") o
