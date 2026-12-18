@@ -8,7 +8,7 @@ The notebook explores rental patterns and checks data quality. The notebook uses
 
 ## Dataset
 
-The project uses `hour.csv` from the [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset). The datasets covers 2011-2012. The dataset is licensed under CC BY 4.0.
+The project uses `hour.csv` from the [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset). The dataset covers 2011–2012. The dataset is licensed under CC BY 4.0.
 
 The `casual` and `registered` columns are excluded because their values sum to the target, `cnt`.
 
