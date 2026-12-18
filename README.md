@@ -1,30 +1,24 @@
-# bike-rental-demand-prediction
+# Hourly Bike Rental Demand Prediction
 
-Hourly Bike demand prediction
+This project uses machine learning to predict hourly bike rentals in Washington, D.C.
 
-The project uses machine learning to predict the number of rentals per hour in Washington DC
+## Dataset
 
-DATASET
+The project uses `hour.csv` from the [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset). The dataset is licensed under CC BY 4.0.
 
-The project uses hour.csv from UCI bike sharing dataset Bike Sharing - UCI Machine Learning Repository 
+The `casual` and `registered` columns are excluded because their values sum to the target, `cnt`.
 
-The casual and registered columns are excluded as the value adds up to cnt
+## Files
 
-Files
+- `Artificial_Intelligence_and_Machine_Learning_code.ipynb` — analysis and modelling notebook
+- `hour.csv` — hourly bike rental dataset
 
-Artificial Intelligence and Machine Learning code.ipynb
-hour.csv
+## Tools
 
-Tools:
+Python, pandas, NumPy, Matplotlib and scikit-learn.
 
-Python
-Pandas
-Numpy
-Mataplotlib
-scikit-learn
+## How to run
 
-How to run it:
-
-Open python in google colab
-Upload hour.csv to the session
-Run the notebook cell top to bottom
+1. Open the notebook in Google Colab.
+2. Upload `hour.csv` to the Colab session.
+3. Run all notebook cells from top to bottom.
